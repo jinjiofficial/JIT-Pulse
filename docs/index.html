@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JIT PULSE — Windows 하드웨어 모니터 | JIT STUDIO</title>
+<meta name="description" content="CPU, GPU, RAM, 저장장치의 실시간 사용률을 한눈에 확인하세요. Windows 11 x64에서 오프라인으로 작동하는 JIT STUDIO의 하드웨어 모니터입니다.">
+<link rel="icon" href="Pulse.ico">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="white"/><path d="M4 17H10L14 7L18 25L22 15H28" stroke="black" fill="none" stroke-width="2" stroke-linejoin="round"/></svg>JIT STUDIO</a>
+  <nav><a href="#screens">앱 화면</a><a href="#guide">실행 방법</a><a href="https://github.com/jinjiofficial/JIT-Pulse">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <svg id="wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <h1>JIT PULSE</h1>
+    <p>CPU, GPU, RAM, 저장장치의 실시간 상태를 한눈에.</p>
+    <a class="download" href="https://github.com/jinjiofficial/JIT-Pulse/releases/download/v1.0.0/JIT-Pulse-v1.0.0-win-x64.zip">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3V15M7 10L12 15L17 10M4 16V20H20V16"/></svg>
+      Windows용 다운로드
+    </a>
+    <small>Windows 11 x64　·　v1.0.0　·　ZIP 72.3 MiB</small>
+  </section>
+  <section id="screens" aria-label="실제 앱 화면">
+    <div class="switch" role="group" aria-label="화면 선택">
+      <button aria-pressed="true" data-file="home.png">대시보드</button>
+      <button aria-pressed="false" data-file="history.png">성능 기록</button>
+      <button aria-pressed="false" data-file="disk.png">저장장치</button>
+    </div>
+    <a id="zoom" href="home.png" aria-label="현재 화면 확대"><img src="home.png" width="1104" height="761" alt="JIT PULSE 대시보드"><span aria-hidden="true">⤢</span></a>
+    <dialog aria-label="화면 확대"><button aria-label="닫기">×</button><img alt=""></dialog>
+  </section>
+  <section class="features">
+    <article><h2>최근 60초 그래프</h2><p>기본 1초 간격으로 사용률을 확인하고, 장치별 현재·최소·최대·평균값을 비교하세요.</p></article>
+    <article><h2>트레이에서 모니터링</h2><p>창을 숨긴 뒤 트레이 아이콘에 마우스를 올리면 CPU와 GPU의 사용률과 온도를 볼 수 있습니다.</p></article>
+    <article><h2>내 PC에 저장하는 기록</h2><p>인터넷 연결 없이 센서를 읽고, 원하는 간격으로 측정값을 CSV 파일에 저장하세요.</p></article>
+  </section>
+  <section id="guide">
+    <h2>실행 방법</h2>
+    <p>Windows 11 x64에서 다운로드한 ZIP 파일의 압축을 모두 푼 뒤, 폴더 안의 <strong>JitPulse.exe</strong>를 실행하세요. .NET 10 런타임이 포함되어 있습니다.</p>
+    <p>장치와 드라이버에 따라 일부 센서는 N/A로 표시됩니다.</p>
+    <a href="https://github.com/jinjiofficial/JIT-Pulse/releases/tag/v1.0.0">릴리스 노트 및 SHA-256 확인 ↗</a>
+  </section>
+</main>
+<footer><strong>JIT STUDIO</strong><span>BUILT WITH AI. INSPIRED BY HUMANITY.</span><a href="https://github.com/jinjiofficial/JIT-Pulse/blob/main/LICENSE">MIT License ↗</a></footer>
+</body>
+</html>
+
