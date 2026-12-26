@@ -1,0 +1,32 @@
+# .NET and IDE output
+bin/
+obj/
+publish/
+artifacts/
+TestResults/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+
+# Local data and credentials
+settings.json
+*.csv
+*.log
+*.tmp
+*.dmp
+.env*
+*.pfx
+*.p12
+*.key
+*.pem
+*.snk
+*.pubxml*
+NuGet.Config
+Thumbs.db
+Desktop.ini
